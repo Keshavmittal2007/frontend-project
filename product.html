@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShoeSpot • Product</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-dot"></span> ShoeSpot</a>
+      <nav class="nav">
+        <a href="index.html#shop">Shop</a>
+       <a href="index.html#featured">Featured</a>
+      </nav>
+      <a class="cart-pill" href="cart.html">🛒 Cart <span id="cartCount" class="count">0</span></a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <a class="back" href="index.html#shop">← Back to shop</a>
+      <div id="productDetails" class="product-details"></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+  <script>
+    initProductPage();
+  </script>
+</body>
+</html>

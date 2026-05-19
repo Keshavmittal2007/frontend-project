@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShoeSpot • Cart</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-dot"></span> ShoeSpot</a>
+      <nav class="nav">
+        <a href="index.html#shop">Shop</a>
+        <a href="index.html#featured">Featured</a>
+      </nav>
+      <a class="cart-pill" href="cart.html">🛒 Cart <span id="cartCount" class="count">0</span></a>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Your Cart</h2>
+        <p class="muted">Increase/decrease quantity. Checkout demo.</p>
+      </div>
+
+      <div class="cart-layout">
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="summary">
+          <h3>Summary</h3>
+          <div class="sum-row"><span class="muted">Subtotal</span><strong id="subTotal">₹0</strong></div>
+          <div class="sum-row"><span class="muted">Shipping</span><strong id="ship">₹0</strong></div>
+          <div class="sum-row total"><span>Total</span><strong id="grandTotal">₹0</strong></div>
+
+          <button id="checkoutBtn" class="btn primary full">Checkout</button>
+          <button id="clearCartBtn" class="btn full">Clear Cart</button>
+          <a class="btn ghost full" href="index.html#shop">Continue Shopping</a>
+
+          <p class="muted small" id="orderMsg" style="margin-top:10px;"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+  <script>
+    initCartPage();
+  </script>
+</body>
+</html>
